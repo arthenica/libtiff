@@ -1,5 +1,18 @@
 Contributing
-------------
+============
+
+AI policy
+---------
+
+The use of AI tools and services is permitted, but you are fully
+responsible for anything you submit. You are expected to have read,
+understood, reviewed and tested all AI-generated code and documentation
+in your submission. Please read the
+[AI policy](doc/project/ai-policy.rst) before using AI tools to prepare
+a merge request, issue or security report.
+
+Code formatting
+---------------
 
 libtiff uses a ``.clang-format`` file to enforce code formatting rules.
 
